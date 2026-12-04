@@ -86,6 +86,7 @@ export function unicorn(options: OptionsUnicorn = {}): FlatConfigItem[] {
               "unicorn/prefer-prototype-methods": "error",
               "unicorn/prefer-query-selector": "error",
               "unicorn/prefer-reflect-apply": "error",
+              "unicorn/prefer-regexp-exec": "error",
               "unicorn/prefer-regexp-test": "error",
               "unicorn/prefer-single-call": "error",
               "unicorn/prefer-string-replace-all": "error",
