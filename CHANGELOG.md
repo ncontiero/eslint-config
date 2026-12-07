@@ -1,5 +1,19 @@
 # @ncontiero/eslint-config
 
+## 9.0.0
+
+### Major Changes
+
+- [`00d742c`](https://github.com/ncontiero/eslint-config/commit/00d742ca5c104cc341ae22ebddf729ae92ad144f) - chore!: require Node.js >=22.13.0
+
+### Minor Changes
+
+- [`9fe1dfa`](https://github.com/ncontiero/eslint-config/commit/9fe1dfa292023b57a6b0f9b09826f01da0fe44e1) - feat(unicorn): enable `unicorn/prefer-regexp-exec` rule
+
+### Patch Changes
+
+- [#732](https://github.com/ncontiero/eslint-config/pull/732) [`c3ed4a4`](https://github.com/ncontiero/eslint-config/commit/c3ed4a4b4bb616342e1d9315ab6ebb1c83fcb586) - chore(deps): update eslint-plugin-unicorn to v80
+
 ## 8.6.2
 
 ### Patch Changes
